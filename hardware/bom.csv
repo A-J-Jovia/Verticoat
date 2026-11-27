@@ -1,0 +1,14 @@
+S_No,Component,Specification,Quantity,Unit_Price_INR,Amount_INR,Subsystem
+1,ESP32 Development Board,"240 MHz dual-core MCU, built-in Wi-Fi + Bluetooth",1,498.00,498.00,Control & Compute
+2,L298N Dual H-Bridge Motor Driver,"Dual H-bridge, 12V, PWM speed & direction control",2,290.50,581.00,Actuation Drivers
+3,IRF520 MOSFET Switch Module,PWM high-current switch for 12V diaphragm pump,1,149.40,149.40,Spray Control
+4,12V Metal-Geared Motors (Rover),"12V DC geared motors with metal gearbox for 4WD rover base",2,788.50,1577.00,Horizontal Mobility
+5,12V DC Motor with GT2 Pulley,12V geared DC motor coupled with toothed GT2 pulley,1,664.00,664.00,Vertical Axis
+6,12V Diaphragm Fluid Pump,"12V self-priming pump for paint delivery",1,996.00,996.00,Spray Payload
+7,Mist Spray Nozzle & Tubing,"Fine-mist spray nozzle (12 cm fan at 12-15 cm standoff) with flexible tubing",1,373.50,373.50,Spray Payload
+8,Mechanical Roller Limit Switches,Active-LOW top and bottom rail end-stop switches,2,83.00,166.00,Boundary Sensing
+9,2020 V-Slot Rail & Carriage Plate,"1 m 20x20 mm V-slot aluminium extrusion with 4-wheel V-slot carriage plate",1,1162.00,1162.00,Vertical Structure
+10,GT2 Timing Belt & Idler Pulleys,"2 m GT2 timing belt with idler pulleys and belt clamps",1,415.00,415.00,Vertical Drive
+11,12V Rechargeable Battery Pack,"12V battery pack supporting 45+ minutes continuous runtime",1,1826.00,1826.00,Power Supply
+12,Power Electronics & Wiring Set,"LM2596 buck converter (12V to 5V), master rocker switch, XT60 connector, cabling",1 Set,805.10,805.10,Power & Interconnect
+,TOTAL PROTOTYPE HARDWARE COST,,,,9213.00,

@@ -1,0 +1,37 @@
+# Arduino / C++ / PlatformIO
+*.hex
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.a
+build/
+.pio/
+.vscode/
+
+# ROS 2 / Colcon / Gazebo
+install/
+log/
+*.bag
+*.db3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Local Reference Documents (kept locally)
+Project Document/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
